@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="vi" data-goc="../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PLS-SEM hay CB-SEM: chọn theo mục tiêu nghiên cứu · Phòng Nghiên Cứu Mở</title>
+<meta name="description" content="Hai kỹ thuật trả lời hai loại câu hỏi khác nhau. Bốn câu hỏi để chọn, và ba lý do người phản biện không còn chấp nhận.">
+<link rel="canonical" href="https://phuongduycs.github.io/phong-nghien-cuu-mo/ban-tin/pls-sem-hay-cb-sem/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Phòng Nghiên Cứu Mở">
+<meta property="og:title" content="PLS-SEM hay CB-SEM: chọn theo mục tiêu nghiên cứu">
+<meta property="og:description" content="Hai kỹ thuật trả lời hai loại câu hỏi khác nhau. Bốn câu hỏi để chọn, và ba lý do người phản biện không còn chấp nhận.">
+<meta property="og:url" content="https://phuongduycs.github.io/phong-nghien-cuu-mo/ban-tin/pls-sem-hay-cb-sem/">
+<meta property="og:locale" content="vi_VN">
+<link rel="alternate" type="application/rss+xml" title="Bản tin Phòng Nghiên Cứu Mở" href="../../feed.xml">
+<link rel="icon" href="../../tai-nguyen/bieu-tuong.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=Bricolage+Grotesque:opsz,wght@12..96,500..800&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="../../tai-nguyen/style.css?v=202612251941">
+</head>
+<body class="">
+<a class="bo-qua" href="#noi-dung">Tới nội dung chính</a>
+<header class="dau">
+  <div class="khung dau-trong">
+    <a class="ten-site" href="../../" aria-label="Phòng Nghiên Cứu Mở, về trang chủ">
+      <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path d="M21 4H7a3 3 0 0 0-3 3v18a3 3 0 0 0 3 3h14" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/><rect x="20" y="12" width="8" height="8" rx="1.5" class="dau-cham"/></svg>
+      <span>Phòng Nghiên Cứu Mở</span>
+    </a>
+    <nav class="dieu-huong" aria-label="Điều hướng chính">
+      <a href="../../lo-trinh/">Lộ trình</a>
+      <a href="../../cong-cu/">Công cụ</a>
+      <a href="../../mau-bieu/">Mẫu biểu</a>
+      <a href="../../thuat-ngu/">Thuật ngữ</a>
+      <a href="../../hoi-dap/">Hỏi đáp</a>
+      <a href="../../ban-tin/" aria-current="page">Bản tin</a>
+      <a href="../../nhom/">Nhóm nghiên cứu</a>
+    </nav>
+    <button class="nut-tim" type="button" id="mo-tim" aria-haspopup="dialog">
+      <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="m13 13 4.5 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <span>Tìm</span><kbd>/</kbd>
+    </button>
+  </div>
+</header>
+<main id="noi-dung">
+
+<div class="dau-trang"><div class="khung">
+  <p class="duong-dan"><a href="../../">Trang chủ</a> / <a href="../../ban-tin/">Bản tin</a></p>
+  <h1>PLS-SEM hay CB-SEM: chọn theo mục tiêu nghiên cứu</h1>
+  <p class="dan">Hai kỹ thuật trả lời hai loại câu hỏi khác nhau. Bốn câu hỏi để chọn, và ba lý do người phản biện không còn chấp nhận.</p>
+  <p class="meta-bai"><time datetime="2026-12-24">24/12/2026</time><span>Phòng Nghiên Cứu Mở</span><span class="the">Phương pháp</span><span class="the">SEM</span></p>
+</div></div>
+<div class="khung mot-cot"><article class="bai"><p>Câu “em dùng PLS-SEM vì mẫu nhỏ và dữ liệu không phân phối chuẩn” xuất hiện trong nhiều khoá luận và bản thảo. Người phản biện ở các tạp chí có uy tín không còn chấp nhận lý do này. Kỹ thuật phân tích được chọn theo mục tiêu nghiên cứu và bản chất của khái niệm; sự quen thuộc với phần mềm không phải là căn cứ.</p>
+<h2 id="hai-ky-thuat-lam-hai-viec-khac-nhau">Hai kỹ thuật làm hai việc khác nhau</h2>
+<p>CB-SEM (ví dụ gói <code>lavaan</code> trong R, AMOS, Mplus) ước lượng sao cho ma trận hiệp phương sai mô hình sinh ra gần nhất với ma trận quan sát được. Kỹ thuật này trả lời câu hỏi: lý thuyết có phù hợp với dữ liệu hay không. Vì vậy, CB-SEM cung cấp các chỉ số phù hợp toàn cục như CFI, TLI, RMSEA, SRMR.</p>
+<p>PLS-SEM (ví dụ gói <code>seminr</code> trong R, SmartPLS) ước lượng sao cho phương sai được giải thích của các biến phụ thuộc là lớn nhất. Kỹ thuật này trả lời câu hỏi: các biến giải thích và dự báo biến kết quả ở mức độ nào. Vì vậy, trọng tâm đánh giá là R², f² và năng lực dự báo ngoài mẫu.</p>
+<h2 id="bon-cau-hoi-de-chon">Bốn câu hỏi để chọn</h2>
+<div class="cuon"><table><thead><tr><th scope="col">Câu hỏi</th><th scope="col">Nghiêng về CB-SEM</th><th scope="col">Nghiêng về PLS-SEM</th></tr></thead><tbody><tr><td>Mục tiêu chính là gì?</td><td>Kiểm định, so sánh lý thuyết đã vững</td><td>Giải thích và dự báo, mở rộng lý thuyết</td></tr><tr><td>Khái niệm được đo theo dạng nào?</td><td>Toàn bộ dạng kết quả (reflective)</td><td>Có khái niệm dạng cấu tạo (formative)</td></tr><tr><td>Mô hình phức tạp đến đâu?</td><td>Vừa phải, nhiều chỉ báo cho mỗi khái niệm</td><td>Nhiều khái niệm, nhiều đường dẫn, có bậc cao</td></tr><tr><td>Kết quả đầu ra cần có là gì?</td><td>Chỉ số phù hợp toàn cục</td><td>Điểm số biến tiềm ẩn để dùng tiếp, dự báo</td></tr></tbody></table></div>
+<p>Hair và cộng sự (2019) trình bày đầy đủ các tiêu chí này. Nếu cả bốn tiêu chí đều không nghiêng rõ về một kỹ thuật, có thể chạy cả hai, báo cáo một kỹ thuật là chính và dùng kỹ thuật kia để kiểm tra độ vững.</p>
+<h2 id="ba-ly-do-khong-con-duoc-chap-nhan">Ba lý do không còn được chấp nhận</h2>
+<ol><li><strong>“Mẫu của em nhỏ.”</strong> PLS-SEM vẫn cần đủ công suất thống kê. Mẫu nhỏ cho ước lượng kém ổn định ở cả hai kỹ thuật. Cỡ mẫu tối thiểu cần được tính trước khi bàn đến kỹ thuật.</li><li><strong>“Dữ liệu không phân phối chuẩn.”</strong> CB-SEM có các ước lượng vững với dữ liệu lệch chuẩn và dữ liệu thứ bậc, ví dụ MLR và WLSMV trong <code>lavaan</code>.</li><li><strong>“PLS-SEM dễ ra kết quả hơn.”</strong> Khi mô hình không đạt độ phù hợp ở CB-SEM, đó là thông tin về chính mô hình và cần được xem xét. Đổi sang kỹ thuật khác không giải quyết được vấn đề này.</li></ol>
+<h2 id="cach-trinh-bay-ly-do-lua-chon">Cách trình bày lý do lựa chọn</h2>
+<p>Một đoạn ba câu là đủ, gồm: mục tiêu nghiên cứu là gì, mô hình có đặc điểm gì khiến kỹ thuật này phù hợp, và kết quả được báo cáo theo hướng dẫn nào. Ví dụ:</p>
+<blockquote><p>Nghiên cứu nhằm giải thích và dự báo ý định mua lại, mô hình có một khái niệm dạng cấu tạo và hai quan hệ trung gian nối tiếp. Vì vậy PLS-SEM được chọn theo các tiêu chí của Hair và cộng sự (2019), và kết quả được báo cáo theo trình tự mô hình đo lường, mô hình cấu trúc, năng lực dự báo.</p></blockquote>
+<p>Để chạy cả hai kỹ thuật trên cùng một bộ dữ liệu và so sánh, Phòng Lab R–SEM có nhánh CB-SEM (Bài 10–13) và nhánh PLS-SEM (Bài 14–19). Xem trong <a href="../../cong-cu/#lab-r-sem">kho công cụ</a>.</p>
+<h2 id="tai-lieu">Tài liệu</h2>
+<ul><li>Hair, J. F., Risher, J. J., Sarstedt, M., &amp; Ringle, C. M. (2019). When to use and how to report the results of PLS-SEM. <em>European Business Review, 31</em>(1), 2–24.</li><li>Rigdon, E. E., Sarstedt, M., &amp; Ringle, C. M. (2017). On comparing results from CB-SEM and PLS-SEM: Five perspectives and five recommendations. <em>Marketing ZFP, 39</em>(3), 4–16.</li><li>Shmueli, G., Sarstedt, M., Hair, J. F., và cộng sự (2019). Predictive model assessment in PLS-SEM: Guidelines for using PLSpredict. <em>European Journal of Marketing, 53</em>(11), 2322–2347.</li></ul></article><nav class="truoc-sau" aria-label="Bài khác"><a href="../../ban-tin/co-mau-bao-nhieu-la-du/"><small>← Bài trước</small><strong>Cỡ mẫu bao nhiêu là đủ cho mô hình SEM</strong></a><a class="sau" href="../../ban-tin/do-luong-ket-qua-hay-cau-tao/"><small>Bài sau →</small><strong>Đo lường dạng kết quả hay dạng cấu tạo: bốn tiêu chí xác định</strong></a></nav></div>
+
+</main>
+<footer class="chan">
+  <div class="khung chan-trong">
+    <div>
+      <p class="chan-ten">Phòng Nghiên Cứu Mở</p>
+      <p>Công cụ, lộ trình và bản tin cho người làm nghiên cứu kinh tế, kinh doanh.</p>
+    </div>
+    <nav aria-label="Liên kết cuối trang">
+      <a href="../../lo-trinh/">Lộ trình tám bước</a>
+      <a href="../../cong-cu/">Kho công cụ</a>
+      <a href="../../mau-bieu/">Mẫu biểu</a>
+      <a href="../../thuat-ngu/">Thuật ngữ</a>
+      <a href="../../hoi-dap/">Hỏi đáp</a>
+      <a href="../../ban-tin/">Bản tin</a>
+      <a href="../../feed.xml">RSS</a>
+      <a href="../../nhom/">Nhóm nghiên cứu</a>
+      <a href="https://github.com/phuongduycs/phong-nghien-cuu-mo/issues" rel="noopener">Góp ý, báo lỗi</a>
+    </nav>
+    <p class="chan-ban-quyen">© 2026 Nguyễn Bình Phương Duy. Nội dung dùng lại theo giấy phép <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.vi" rel="noopener license">CC BY-NC 4.0</a>. Cập nhật 25/12/2026.</p>
+  </div>
+</footer>
+<dialog id="hop-tim" class="hop-tim" aria-label="Tìm trong toàn site">
+  <form method="dialog" class="hop-tim-dau">
+    <label for="o-tim-chung" class="an">Tìm trong toàn site</label>
+    <input id="o-tim-chung" type="search" placeholder="Tìm công cụ, bước, bài viết…" autocomplete="off">
+    <button type="submit" class="nut-phu">Đóng</button>
+  </form>
+  <ul id="ket-qua-tim" class="ket-qua-tim"></ul>
+  <p id="tim-rong" class="tim-rong" hidden>Không thấy kết quả. Thử từ khoá ngắn hơn, ví dụ “thang đo” hoặc “Scopus”.</p>
+</dialog>
+<script src="../../tai-nguyen/chi-muc.js?v=202612251941"></script>
+<script src="../../tai-nguyen/app.js?v=202612251941"></script>
+</body>
+</html>
