@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="vi" data-goc="../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cỡ mẫu bao nhiêu là đủ cho mô hình SEM · Phòng Nghiên Cứu Mở</title>
+<meta name="description" content="Quy tắc mười lần cho con số quá thấp. Ba cách tính có căn cứ, kèm bảng tra nhanh cho PLS-SEM.">
+<link rel="canonical" href="https://phuongduycs.github.io/phong-nghien-cuu-mo/ban-tin/co-mau-bao-nhieu-la-du/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Phòng Nghiên Cứu Mở">
+<meta property="og:title" content="Cỡ mẫu bao nhiêu là đủ cho mô hình SEM">
+<meta property="og:description" content="Quy tắc mười lần cho con số quá thấp. Ba cách tính có căn cứ, kèm bảng tra nhanh cho PLS-SEM.">
+<meta property="og:url" content="https://phuongduycs.github.io/phong-nghien-cuu-mo/ban-tin/co-mau-bao-nhieu-la-du/">
+<meta property="og:locale" content="vi_VN">
+<link rel="alternate" type="application/rss+xml" title="Bản tin Phòng Nghiên Cứu Mở" href="../../feed.xml">
+<link rel="icon" href="../../tai-nguyen/bieu-tuong.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=Bricolage+Grotesque:opsz,wght@12..96,500..800&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="../../tai-nguyen/style.css?v=202612251941">
+</head>
+<body class="">
+<a class="bo-qua" href="#noi-dung">Tới nội dung chính</a>
+<header class="dau">
+  <div class="khung dau-trong">
+    <a class="ten-site" href="../../" aria-label="Phòng Nghiên Cứu Mở, về trang chủ">
+      <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path d="M21 4H7a3 3 0 0 0-3 3v18a3 3 0 0 0 3 3h14" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/><rect x="20" y="12" width="8" height="8" rx="1.5" class="dau-cham"/></svg>
+      <span>Phòng Nghiên Cứu Mở</span>
+    </a>
+    <nav class="dieu-huong" aria-label="Điều hướng chính">
+      <a href="../../lo-trinh/">Lộ trình</a>
+      <a href="../../cong-cu/">Công cụ</a>
+      <a href="../../mau-bieu/">Mẫu biểu</a>
+      <a href="../../thuat-ngu/">Thuật ngữ</a>
+      <a href="../../hoi-dap/">Hỏi đáp</a>
+      <a href="../../ban-tin/" aria-current="page">Bản tin</a>
+      <a href="../../nhom/">Nhóm nghiên cứu</a>
+    </nav>
+    <button class="nut-tim" type="button" id="mo-tim" aria-haspopup="dialog">
+      <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="m13 13 4.5 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <span>Tìm</span><kbd>/</kbd>
+    </button>
+  </div>
+</header>
+<main id="noi-dung">
+
+<div class="dau-trang"><div class="khung">
+  <p class="duong-dan"><a href="../../">Trang chủ</a> / <a href="../../ban-tin/">Bản tin</a></p>
+  <h1>Cỡ mẫu bao nhiêu là đủ cho mô hình SEM</h1>
+  <p class="dan">Quy tắc mười lần cho con số quá thấp. Ba cách tính có căn cứ, kèm bảng tra nhanh cho PLS-SEM.</p>
+  <p class="meta-bai"><time datetime="2026-12-23">23/12/2026</time><span>Phòng Nghiên Cứu Mở</span><span class="the">Phương pháp</span><span class="the">Cỡ mẫu</span></p>
+</div></div>
+<div class="khung mot-cot"><article class="bai"><p>Về cỡ mẫu cho khảo sát, ba quy tắc được nhắc đến nhiều nhất là: năm phiếu cho mỗi câu hỏi, mười lần số đường dẫn hướng vào một biến, hoặc trên 200 phiếu là đủ. Cả ba quy tắc đều dễ áp dụng, nhưng đều bỏ qua yếu tố quan trọng nhất: độ lớn của hiệu ứng cần phát hiện.</p>
+<h2 id="vi-sao-quy-tac-muoi-lan-khong-du">Vì sao quy tắc mười lần không đủ</h2>
+<p>Quy tắc mười lần nói rằng cỡ mẫu tối thiểu bằng mười lần số đường dẫn lớn nhất hướng vào một khái niệm. Theo đó, một mô hình có bốn đường dẫn hướng vào biến phụ thuộc chỉ cần 40 phiếu. Kock và Hadaya (2018) chứng minh bằng mô phỏng rằng quy tắc này thường cho cỡ mẫu thấp hơn nhiều so với mức cần để đạt công suất 80%.</p>
+<p>Cỡ mẫu phụ thuộc vào độ lớn hiệu ứng nhỏ nhất cần phát hiện. Hiệu ứng càng nhỏ, mẫu càng phải lớn.</p>
+<h2 id="cach-1-can-bac-hai-nghich-dao-cho-pls-sem">Cách 1: căn bậc hai nghịch đảo, cho PLS-SEM</h2>
+<p>Kock và Hadaya (2018) đề xuất một công thức đơn giản. Với mức ý nghĩa 5% và công suất 80%:</p>
+<blockquote><p>n tối thiểu = (2,486 / |hệ số đường dẫn nhỏ nhất kỳ vọng|)²</p></blockquote>
+<p>Người nghiên cứu ước lượng hệ số đường dẫn nhỏ nhất còn có ý nghĩa thực tiễn, dựa trên các nghiên cứu trước, rồi tra bảng.</p>
+<div class="cuon"><table><thead><tr><th scope="col">Hệ số đường dẫn nhỏ nhất kỳ vọng</th><th scope="col">Cỡ mẫu tối thiểu</th></tr></thead><tbody><tr><td>0,30</td><td>69</td></tr><tr><td>0,25</td><td>99</td></tr><tr><td>0,20</td><td>155</td></tr><tr><td>0,15</td><td>275</td></tr><tr><td>0,10</td><td>619</td></tr></tbody></table></div>
+<p>Phần lớn nghiên cứu hành vi có những đường dẫn quanh mức 0,15 đến 0,20. Vì vậy, mức tối thiểu nên đặt trong khoảng 155 đến 275 phiếu hợp lệ, và cao hơn nếu có biến điều tiết hoặc so sánh nhóm.</p>
+<h2 id="cach-2-phan-tich-cong-suat-cho-hoi-quy">Cách 2: phân tích công suất cho hồi quy</h2>
+<p>Phần mềm G*Power (Faul và cộng sự, 2009) tính cỡ mẫu cho phép kiểm định F trong hồi quy bội. Đầu vào gồm độ lớn hiệu ứng f² (0,02 là nhỏ, 0,15 là trung bình, 0,35 là lớn theo Cohen, 1988), mức ý nghĩa, công suất mong muốn và số biến dự báo của phương trình phức tạp nhất trong mô hình. Cách này phù hợp với mô hình hồi quy và có thể dùng làm ước lượng cho PLS-SEM.</p>
+<h2 id="cach-3-cong-suat-theo-rmsea-cho-cb-sem">Cách 3: công suất theo RMSEA, cho CB-SEM</h2>
+<p>Với CB-SEM, vấn đề đặt ra là cỡ mẫu có đủ để phân biệt mô hình phù hợp tốt với mô hình phù hợp ở mức trung bình hay không. MacCallum, Browne và Sugawara (1996) đưa ra cách tính dựa trên RMSEA và số bậc tự do của mô hình. Mô hình càng ít bậc tự do thì cỡ mẫu yêu cầu càng lớn. Cách này tính được bằng gói <code>semTools</code> trong R.</p>
+<h2 id="ba-luu-y">Ba lưu ý</h2>
+<ol><li>Kết quả tính được là số phiếu <strong>hợp lệ sau khi sàng lọc</strong>. Cần phát nhiều hơn để bù số phiếu bị loại.</li><li>Phân tích đa nhóm cần đủ cỡ mẫu cho <strong>từng nhóm</strong>.</li><li>Ghi cách tính vào phần phương pháp, kèm giả định về độ lớn hiệu ứng và nguồn của giả định đó.</li></ol>
+<p>Phòng Lab R–SEM có sẵn công cụ tính cỡ mẫu theo cách 1 và cách 3. Xem trong <a href="../../cong-cu/#lab-r-sem">kho công cụ</a>, và đọc thêm <a href="../../lo-trinh/thiet-ke-thang-do/">Bước 4 của lộ trình</a>.</p>
+<h2 id="tai-lieu">Tài liệu</h2>
+<ul><li>Cohen, J. (1988). <em>Statistical power analysis for the behavioral sciences</em> (ấn bản thứ 2). Lawrence Erlbaum.</li><li>Faul, F., Erdfelder, E., Buchner, A., &amp; Lang, A.-G. (2009). Statistical power analyses using G*Power 3.1: Tests for correlation and regression analyses. <em>Behavior Research Methods, 41</em>(4), 1149–1160.</li><li>Kock, N., &amp; Hadaya, P. (2018). Minimum sample size estimation in PLS-SEM: The inverse square root and gamma-exponential methods. <em>Information Systems Journal, 28</em>(1), 227–261.</li><li>MacCallum, R. C., Browne, M. W., &amp; Sugawara, H. M. (1996). Power analysis and determination of sample size for covariance structure modeling. <em>Psychological Methods, 1</em>(2), 130–149.</li></ul></article><nav class="truoc-sau" aria-label="Bài khác"><a class="sau" href="../../ban-tin/pls-sem-hay-cb-sem/"><small>Bài sau →</small><strong>PLS-SEM hay CB-SEM: chọn theo mục tiêu nghiên cứu</strong></a></nav></div>
+
+</main>
+<footer class="chan">
+  <div class="khung chan-trong">
+    <div>
+      <p class="chan-ten">Phòng Nghiên Cứu Mở</p>
+      <p>Công cụ, lộ trình và bản tin cho người làm nghiên cứu kinh tế, kinh doanh.</p>
+    </div>
+    <nav aria-label="Liên kết cuối trang">
+      <a href="../../lo-trinh/">Lộ trình tám bước</a>
+      <a href="../../cong-cu/">Kho công cụ</a>
+      <a href="../../mau-bieu/">Mẫu biểu</a>
+      <a href="../../thuat-ngu/">Thuật ngữ</a>
+      <a href="../../hoi-dap/">Hỏi đáp</a>
+      <a href="../../ban-tin/">Bản tin</a>
+      <a href="../../feed.xml">RSS</a>
+      <a href="../../nhom/">Nhóm nghiên cứu</a>
+      <a href="https://github.com/phuongduycs/phong-nghien-cuu-mo/issues" rel="noopener">Góp ý, báo lỗi</a>
+    </nav>
+    <p class="chan-ban-quyen">© 2026 Nguyễn Bình Phương Duy. Nội dung dùng lại theo giấy phép <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.vi" rel="noopener license">CC BY-NC 4.0</a>. Cập nhật 25/12/2026.</p>
+  </div>
+</footer>
+<dialog id="hop-tim" class="hop-tim" aria-label="Tìm trong toàn site">
+  <form method="dialog" class="hop-tim-dau">
+    <label for="o-tim-chung" class="an">Tìm trong toàn site</label>
+    <input id="o-tim-chung" type="search" placeholder="Tìm công cụ, bước, bài viết…" autocomplete="off">
+    <button type="submit" class="nut-phu">Đóng</button>
+  </form>
+  <ul id="ket-qua-tim" class="ket-qua-tim"></ul>
+  <p id="tim-rong" class="tim-rong" hidden>Không thấy kết quả. Thử từ khoá ngắn hơn, ví dụ “thang đo” hoặc “Scopus”.</p>
+</dialog>
+<script src="../../tai-nguyen/chi-muc.js?v=202612251941"></script>
+<script src="../../tai-nguyen/app.js?v=202612251941"></script>
+</body>
+</html>
