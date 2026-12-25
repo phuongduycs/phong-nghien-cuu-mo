@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="vi" data-goc="../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bước 6: Phân tích dữ liệu · Phòng Nghiên Cứu Mở</title>
+<meta name="description" content="Đánh giá mô hình đo lường trước, mô hình cấu trúc sau, và báo cáo độ lớn hiệu ứng bên cạnh giá trị p.">
+<link rel="canonical" href="https://phuongduycs.github.io/phong-nghien-cuu-mo/lo-trinh/phan-tich-du-lieu/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Phòng Nghiên Cứu Mở">
+<meta property="og:title" content="Bước 6: Phân tích dữ liệu">
+<meta property="og:description" content="Đánh giá mô hình đo lường trước, mô hình cấu trúc sau, và báo cáo độ lớn hiệu ứng bên cạnh giá trị p.">
+<meta property="og:url" content="https://phuongduycs.github.io/phong-nghien-cuu-mo/lo-trinh/phan-tich-du-lieu/">
+<meta property="og:locale" content="vi_VN">
+<link rel="alternate" type="application/rss+xml" title="Bản tin Phòng Nghiên Cứu Mở" href="../../feed.xml">
+<link rel="icon" href="../../tai-nguyen/bieu-tuong.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=Bricolage+Grotesque:opsz,wght@12..96,500..800&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="../../tai-nguyen/style.css?v=202612251941">
+</head>
+<body class="">
+<a class="bo-qua" href="#noi-dung">Tới nội dung chính</a>
+<header class="dau">
+  <div class="khung dau-trong">
+    <a class="ten-site" href="../../" aria-label="Phòng Nghiên Cứu Mở, về trang chủ">
+      <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path d="M21 4H7a3 3 0 0 0-3 3v18a3 3 0 0 0 3 3h14" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/><rect x="20" y="12" width="8" height="8" rx="1.5" class="dau-cham"/></svg>
+      <span>Phòng Nghiên Cứu Mở</span>
+    </a>
+    <nav class="dieu-huong" aria-label="Điều hướng chính">
+      <a href="../../lo-trinh/" aria-current="page">Lộ trình</a>
+      <a href="../../cong-cu/">Công cụ</a>
+      <a href="../../mau-bieu/">Mẫu biểu</a>
+      <a href="../../thuat-ngu/">Thuật ngữ</a>
+      <a href="../../hoi-dap/">Hỏi đáp</a>
+      <a href="../../ban-tin/">Bản tin</a>
+      <a href="../../nhom/">Nhóm nghiên cứu</a>
+    </nav>
+    <button class="nut-tim" type="button" id="mo-tim" aria-haspopup="dialog">
+      <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="m13 13 4.5 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <span>Tìm</span><kbd>/</kbd>
+    </button>
+  </div>
+</header>
+<main id="noi-dung">
+
+<div class="dau-trang"><div class="khung">
+  <p class="duong-dan"><a href="../../">Trang chủ</a> / <a href="../../lo-trinh/">Lộ trình</a> / Bước 06</p>
+  <span class="so-lon">Bước 06 trong 08</span>
+  <h1>Phân tích dữ liệu</h1>
+  <p class="dan">Đánh giá mô hình đo lường trước, mô hình cấu trúc sau, và báo cáo độ lớn hiệu ứng bên cạnh giá trị p.</p>
+</div></div>
+<div class="khung hai-cot">
+  <div>
+    <article class="bai">
+      <aside class="hop hop-ra"><p class="hop-ten">Sản phẩm phải có trước khi đi tiếp</p><p>Một tệp mã phân tích chạy lại được từ dữ liệu thô đến bảng kết quả cuối cùng, kèm các bảng đánh giá mô hình đo lường và mô hình cấu trúc.</p><p class="hop-lk"><a href="../../mau-bieu/#mau-06">Tải mẫu</a><a href="../../lo-trinh/vi-du/#buoc-6-phan-tich-du-lieu">Xem ví dụ</a></p></aside>
+      <p>Trình tự phân tích có ý nghĩa về phương pháp. Hệ số đường dẫn chỉ có thể diễn giải khi các thang đo đã đạt độ tin cậy và giá trị; vì vậy, mô hình đo lường luôn được đánh giá trước mô hình cấu trúc.</p>
+<h2 id="viec-can-lam">Việc cần làm</h2>
+<p class="viec-mo"><button type="button" class="nut-phu" data-mo-het>Mở tất cả</button></p><ol class="ds-viec"><li><details class="viec"><summary>Mô tả và kiểm tra dữ liệu</summary><p>Thống kê mô tả, dữ liệu thiếu, giá trị ngoại lai và phân phối của từng biến quan sát.</p></details></li><li><details class="viec"><summary>Đánh giá mô hình đo lường</summary><p>Hệ số tải, độ tin cậy (Cronbach’s alpha, độ tin cậy tổng hợp), phương sai trích trung bình (AVE) và giá trị phân biệt theo tỷ lệ HTMT (Henseler và cộng sự, 2015).</p></details></li><li><details class="viec"><summary>Kiểm tra sai lệch phương pháp chung</summary><p>Chọn kỹ thuật phù hợp với thiết kế: biến đánh dấu, nhân tố phương pháp chung hoặc VIF toàn phần.</p></details></li><li><details class="viec"><summary>Đánh giá mô hình cấu trúc</summary><p>Với PLS-SEM: VIF, hệ số đường dẫn kèm khoảng tin cậy bootstrap, R², f² và năng lực dự báo ngoài mẫu (PLSpredict). Với CB-SEM: đánh giá các chỉ số phù hợp CFI, TLI, RMSEA và SRMR (Hu &amp; Bentler, 1999) trước khi diễn giải hệ số.</p></details></li><li><details class="viec"><summary>Kiểm định trung gian và điều tiết</summary><p>Dùng khoảng tin cậy bootstrap của hiệu ứng gián tiếp và của hiệu ứng tương tác.</p></details></li><li><details class="viec"><summary>Kiểm tra độ vững</summary><p>Thêm biến kiểm soát, thử mô hình thay thế, và so sánh nhóm sau khi đã kiểm tra bất biến đo lường.</p></details></li></ol>
+<p>Các ngưỡng đánh giá của từng chỉ số, kèm nguồn trích dẫn, được tập hợp tại <a href="../../nguong-chi-so/">bảng ngưỡng chỉ số</a>.</p>
+<h2 id="yeu-cau-theo-tung-cap">Yêu cầu theo từng cấp</h2>
+<div class="cuon"><table><thead><tr><th scope="col">Cấp</th><th scope="col">Mức cần đạt</th></tr></thead><tbody><tr><td>Sinh viên</td><td>Thống kê mô tả, độ tin cậy, phân tích nhân tố, sau đó hồi quy hoặc SEM cơ bản. Giải thích được ý nghĩa của từng con số trong bảng.</td></tr><tr><td>Học viên, NCS</td><td>Đủ hai tầng đo lường và cấu trúc, có trung gian hoặc điều tiết, và ít nhất một kiểm tra độ vững.</td></tr><tr><td>Giảng viên</td><td>Bổ sung dự báo ngoài mẫu, xử lý nội sinh khi cần, kiểm tra bất biến đo lường khi so sánh nhóm, và công bố mã phân tích.</td></tr></tbody></table></div>
+<aside class="hop hop-loi"><p class="hop-ten">Lỗi hay gặp</p><ul><li>Chạy phân tích nhân tố khám phá và phân tích nhân tố khẳng định trên cùng một mẫu, rồi xem đó là bằng chứng xác nhận.</li><li>Loại biến quan sát nhằm cải thiện chỉ số nhưng không báo cáo trong bài.</li><li>Chỉ báo cáo giá trị p, thiếu độ lớn hiệu ứng và khoảng tin cậy.</li><li>Chọn PLS-SEM chỉ vì mẫu nhỏ hoặc dữ liệu không có phân phối chuẩn.</li></ul></aside>
+<h2 id="doc-them">Đọc thêm</h2>
+<ul><li>Hair, J. F., Risher, J. J., Sarstedt, M., &amp; Ringle, C. M. (2019). When to use and how to report the results of PLS-SEM. <em>European Business Review, 31</em>(1), 2–24.</li><li>Henseler, J., Ringle, C. M., &amp; Sarstedt, M. (2015). A new criterion for assessing discriminant validity in variance-based structural equation modeling. <em>Journal of the Academy of Marketing Science, 43</em>(1), 115–135.</li><li>Hu, L., &amp; Bentler, P. M. (1999). Cutoff criteria for fit indexes in covariance structure analysis. <em>Structural Equation Modeling, 6</em>(1), 1–55.</li><li>Shmueli, G., Sarstedt, M., Hair, J. F., và cộng sự (2019). Predictive model assessment in PLS-SEM: Guidelines for using PLSpredict. <em>European Journal of Marketing, 53</em>(11), 2322–2347.</li></ul>
+    </article>
+    <nav class="truoc-sau" aria-label="Bước trước và bước sau"><a href="../../lo-trinh/thu-thap-du-lieu/"><small>← Bước 05</small><strong>Thu thập dữ liệu</strong></a><a class="sau" href="../../lo-trinh/viet-ban-thao/"><small>Bước 07 →</small><strong>Viết bản thảo</strong></a></nav>
+  </div>
+  <aside class="ben" aria-label="Công cụ và các bước khác">
+    <section><h2>Công cụ cho bước này</h2><ul><li><a href="https://phuongduycs.github.io/phong-lab-r-sem/" target="_blank" rel="noopener">Phòng Lab R–SEM ↗</a></li></ul></section>
+    <section><h2>Tám bước</h2><ul class="ds-buoc"><li><span class="so-buoc">01</span><a href="../../lo-trinh/chon-de-tai/">Chọn đề tài</a></li><li><span class="so-buoc">02</span><a href="../../lo-trinh/tong-quan-tai-lieu/">Tổng quan tài liệu</a></li><li><span class="so-buoc">03</span><a href="../../lo-trinh/mo-hinh-gia-thuyet/">Mô hình và giả thuyết</a></li><li><span class="so-buoc">04</span><a href="../../lo-trinh/thiet-ke-thang-do/">Thiết kế và thang đo</a></li><li><span class="so-buoc">05</span><a href="../../lo-trinh/thu-thap-du-lieu/">Thu thập dữ liệu</a></li><li><span class="so-buoc">06</span><a href="../../lo-trinh/phan-tich-du-lieu/" aria-current="page">Phân tích dữ liệu</a></li><li><span class="so-buoc">07</span><a href="../../lo-trinh/viet-ban-thao/">Viết bản thảo</a></li><li><span class="so-buoc">08</span><a href="../../lo-trinh/nop-bai-phan-bien/">Nộp bài và phản biện</a></li></ul></section>
+  </aside>
+</div>
+
+</main>
+<footer class="chan">
+  <div class="khung chan-trong">
+    <div>
+      <p class="chan-ten">Phòng Nghiên Cứu Mở</p>
+      <p>Công cụ, lộ trình và bản tin cho người làm nghiên cứu kinh tế, kinh doanh.</p>
+    </div>
+    <nav aria-label="Liên kết cuối trang">
+      <a href="../../lo-trinh/">Lộ trình tám bước</a>
+      <a href="../../cong-cu/">Kho công cụ</a>
+      <a href="../../mau-bieu/">Mẫu biểu</a>
+      <a href="../../thuat-ngu/">Thuật ngữ</a>
+      <a href="../../hoi-dap/">Hỏi đáp</a>
+      <a href="../../ban-tin/">Bản tin</a>
+      <a href="../../feed.xml">RSS</a>
+      <a href="../../nhom/">Nhóm nghiên cứu</a>
+      <a href="https://github.com/phuongduycs/phong-nghien-cuu-mo/issues" rel="noopener">Góp ý, báo lỗi</a>
+    </nav>
+    <p class="chan-ban-quyen">© 2026 Nguyễn Bình Phương Duy. Nội dung dùng lại theo giấy phép <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.vi" rel="noopener license">CC BY-NC 4.0</a>. Cập nhật 25/12/2026.</p>
+  </div>
+</footer>
+<dialog id="hop-tim" class="hop-tim" aria-label="Tìm trong toàn site">
+  <form method="dialog" class="hop-tim-dau">
+    <label for="o-tim-chung" class="an">Tìm trong toàn site</label>
+    <input id="o-tim-chung" type="search" placeholder="Tìm công cụ, bước, bài viết…" autocomplete="off">
+    <button type="submit" class="nut-phu">Đóng</button>
+  </form>
+  <ul id="ket-qua-tim" class="ket-qua-tim"></ul>
+  <p id="tim-rong" class="tim-rong" hidden>Không thấy kết quả. Thử từ khoá ngắn hơn, ví dụ “thang đo” hoặc “Scopus”.</p>
+</dialog>
+<script src="../../tai-nguyen/chi-muc.js?v=202612251941"></script>
+<script src="../../tai-nguyen/app.js?v=202612251941"></script>
+</body>
+</html>
