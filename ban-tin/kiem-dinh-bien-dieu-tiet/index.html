@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="vi" data-goc="../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kiểm định biến điều tiết: lập luận, ước lượng và diễn giải · Phòng Nghiên Cứu Mở</title>
+<meta name="description" content="Biến điều tiết trả lời câu hỏi quan hệ mạnh hay yếu trong điều kiện nào. Cách viết giả thuyết, tạo số hạng tương tác, vẽ đồ thị độ dốc và những lỗi thường gặp khi diễn giải.">
+<link rel="canonical" href="https://phuongduycs.github.io/phong-nghien-cuu-mo/ban-tin/kiem-dinh-bien-dieu-tiet/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Phòng Nghiên Cứu Mở">
+<meta property="og:title" content="Kiểm định biến điều tiết: lập luận, ước lượng và diễn giải">
+<meta property="og:description" content="Biến điều tiết trả lời câu hỏi quan hệ mạnh hay yếu trong điều kiện nào. Cách viết giả thuyết, tạo số hạng tương tác, vẽ đồ thị độ dốc và những lỗi thường gặp khi diễn giải.">
+<meta property="og:url" content="https://phuongduycs.github.io/phong-nghien-cuu-mo/ban-tin/kiem-dinh-bien-dieu-tiet/">
+<meta property="og:locale" content="vi_VN">
+<link rel="alternate" type="application/rss+xml" title="Bản tin Phòng Nghiên Cứu Mở" href="../../feed.xml">
+<link rel="icon" href="../../tai-nguyen/bieu-tuong.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=Bricolage+Grotesque:opsz,wght@12..96,500..800&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="../../tai-nguyen/style.css?v=202612251941">
+</head>
+<body class="">
+<a class="bo-qua" href="#noi-dung">Tới nội dung chính</a>
+<header class="dau">
+  <div class="khung dau-trong">
+    <a class="ten-site" href="../../" aria-label="Phòng Nghiên Cứu Mở, về trang chủ">
+      <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path d="M21 4H7a3 3 0 0 0-3 3v18a3 3 0 0 0 3 3h14" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/><rect x="20" y="12" width="8" height="8" rx="1.5" class="dau-cham"/></svg>
+      <span>Phòng Nghiên Cứu Mở</span>
+    </a>
+    <nav class="dieu-huong" aria-label="Điều hướng chính">
+      <a href="../../lo-trinh/">Lộ trình</a>
+      <a href="../../cong-cu/">Công cụ</a>
+      <a href="../../mau-bieu/">Mẫu biểu</a>
+      <a href="../../thuat-ngu/">Thuật ngữ</a>
+      <a href="../../hoi-dap/">Hỏi đáp</a>
+      <a href="../../ban-tin/" aria-current="page">Bản tin</a>
+      <a href="../../nhom/">Nhóm nghiên cứu</a>
+    </nav>
+    <button class="nut-tim" type="button" id="mo-tim" aria-haspopup="dialog">
+      <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="m13 13 4.5 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <span>Tìm</span><kbd>/</kbd>
+    </button>
+  </div>
+</header>
+<main id="noi-dung">
+
+<div class="dau-trang"><div class="khung">
+  <p class="duong-dan"><a href="../../">Trang chủ</a> / <a href="../../ban-tin/">Bản tin</a></p>
+  <h1>Kiểm định biến điều tiết: lập luận, ước lượng và diễn giải</h1>
+  <p class="dan">Biến điều tiết trả lời câu hỏi quan hệ mạnh hay yếu trong điều kiện nào. Cách viết giả thuyết, tạo số hạng tương tác, vẽ đồ thị độ dốc và những lỗi thường gặp khi diễn giải.</p>
+  <p class="meta-bai"><time datetime="2026-12-25">25/12/2026</time><span>Phòng Nghiên Cứu Mở</span><span class="the">Phương pháp</span><span class="the">SEM</span></p>
+</div></div>
+<div class="khung mot-cot"><article class="bai"><p>Biến trung gian giải thích vì sao một quan hệ tồn tại; biến điều tiết cho biết quan hệ đó mạnh lên, yếu đi hay đổi chiều trong điều kiện nào. Hai vai trò này thường bị nhầm lẫn trong giai đoạn xây dựng mô hình, và việc kiểm định biến điều tiết thường dừng ở một hệ số có ý nghĩa mà thiếu phần diễn giải. Bài này trình bày các bước từ lập luận đến báo cáo.</p>
+<h2 id="lap-luan-truoc-khi-kiem-dinh">Lập luận trước khi kiểm định</h2>
+<p>Một giả thuyết điều tiết cần nêu rõ ba nội dung: quan hệ nào bị điều tiết, biến nào điều tiết, và chiều của sự thay đổi. So sánh hai cách viết:</p>
+<div class="cuon"><table><thead><tr><th scope="col">Cách viết</th><th scope="col">Nhận xét</th></tr></thead><tbody><tr><td>Kinh nghiệm mua sắm trực tuyến điều tiết quan hệ giữa niềm tin và ý định mua</td><td>Chưa nêu chiều; không thể bị bác bỏ theo một hướng cụ thể</td></tr><tr><td>Quan hệ tích cực giữa niềm tin và ý định mua yếu hơn ở nhóm có nhiều kinh nghiệm mua sắm trực tuyến</td><td>Nêu rõ quan hệ, biến điều tiết và chiều thay đổi</td></tr></tbody></table></div>
+<p>Lập luận cần giải thích cơ chế: vì sao ở mức cao của biến điều tiết, biến độc lập lại có tác động khác đi. Việc đưa một biến nhân khẩu học vào làm biến điều tiết mà không có lập luận lý thuyết thường bị người phản biện xem là phân tích mang tính thăm dò.</p>
+<h2 id="uoc-luong">Ước lượng</h2>
+<p>Với biến điều tiết liên tục, hiệu ứng điều tiết được kiểm định qua số hạng tương tác giữa biến độc lập và biến điều tiết. Các bước thực hiện như sau.</p>
+<ol><li>Quy tâm hoặc chuẩn hoá biến độc lập và biến điều tiết trước khi tạo số hạng tương tác, nhằm thuận tiện cho việc diễn giải các hệ số (Aiken &amp; West, 1991).</li><li>Đưa đồng thời biến độc lập, biến điều tiết và số hạng tương tác vào mô hình. Bỏ tác động trực tiếp của biến điều tiết làm sai lệch ước lượng của số hạng tương tác.</li><li>Suy diễn về hệ số của số hạng tương tác bằng khoảng tin cậy bootstrap.</li></ol>
+<p>Với biến điều tiết phân loại, chẳng hạn giới tính hoặc loại hình doanh nghiệp, cách tiếp cận phù hợp là phân tích đa nhóm. Trước khi so sánh hệ số giữa các nhóm, cần kiểm tra bất biến đo lường; ngưỡng tham khảo có tại <a href="../../nguong-chi-so/#cb-sem">bảng ngưỡng chỉ số</a>.</p>
+<p>Việc chia đôi một biến liên tục tại trung vị để tạo hai nhóm làm mất thông tin và giảm công suất thống kê, nên cần tránh khi biến điều tiết vốn là biến liên tục.</p>
+<h2 id="dien-giai">Diễn giải</h2>
+<p>Hệ số tương tác có ý nghĩa mới chỉ cho biết hiệu ứng điều tiết tồn tại. Dawson (2014) khuyến nghị hai bước tiếp theo.</p>
+<ol><li><strong>Vẽ đồ thị tương tác.</strong> Đồ thị biểu diễn quan hệ giữa biến độc lập và biến phụ thuộc tại mức thấp và mức cao của biến điều tiết, thường lấy tại một độ lệch chuẩn dưới và trên giá trị trung bình. Đồ thị cho thấy dạng của tương tác: quan hệ mạnh lên, yếu đi hay đổi chiều.</li><li><strong>Kiểm định độ dốc đơn.</strong> Kiểm định này xác định tại từng mức của biến điều tiết, tác động của biến độc lập có khác không hay không.</li></ol>
+<p>Khi mô hình có số hạng tương tác, hệ số của biến độc lập không còn là tác động trung bình; đó là tác động khi biến điều tiết bằng không, tức bằng giá trị trung bình nếu đã quy tâm. Diễn giải hệ số này như một tác động chính thông thường là lỗi phổ biến.</p>
+<h2 id="noi-dung-can-bao-cao">Nội dung cần báo cáo</h2>
+<ul><li>Cách tạo số hạng tương tác và cách xử lý biến trước khi tạo.</li><li>Hệ số của số hạng tương tác kèm khoảng tin cậy, và độ lớn hiệu ứng f² của tương tác.</li><li>Đồ thị tương tác và kết quả kiểm định độ dốc đơn.</li><li>Với phân tích đa nhóm: kết quả kiểm tra bất biến đo lường và kiểm định khác biệt hệ số giữa các nhóm.</li></ul>
+<p>Hiệu ứng điều tiết thường có độ lớn nhỏ và cần cỡ mẫu lớn hơn so với tác động trực tiếp, nên cần được tính đến ngay khi xác định cỡ mẫu; xem <a href="../../ban-tin/co-mau-bao-nhieu-la-du/">Cỡ mẫu bao nhiêu là đủ</a> và <a href="../../ban-tin/kiem-dinh-bien-trung-gian/">Kiểm định biến trung gian</a>.</p>
+<h2 id="tai-lieu">Tài liệu</h2>
+<ul><li>Aiken, L. S., &amp; West, S. G. (1991). <em>Multiple regression: Testing and interpreting interactions</em>. Sage.</li><li>Dawson, J. F. (2014). Moderation in management research: What, why, when, and how. <em>Journal of Business and Psychology, 29</em>(1), 1–19.</li></ul></article><nav class="truoc-sau" aria-label="Bài khác"><a href="../../ban-tin/do-luong-ket-qua-hay-cau-tao/"><small>← Bài trước</small><strong>Đo lường dạng kết quả hay dạng cấu tạo: bốn tiêu chí xác định</strong></a><a class="sau" href="../../ban-tin/kiem-dinh-bien-trung-gian/"><small>Bài sau →</small><strong>Kiểm định biến trung gian: từ bốn bước đến khoảng tin cậy bootstrap</strong></a></nav></div>
+
+</main>
+<footer class="chan">
+  <div class="khung chan-trong">
+    <div>
+      <p class="chan-ten">Phòng Nghiên Cứu Mở</p>
+      <p>Công cụ, lộ trình và bản tin cho người làm nghiên cứu kinh tế, kinh doanh.</p>
+    </div>
+    <nav aria-label="Liên kết cuối trang">
+      <a href="../../lo-trinh/">Lộ trình tám bước</a>
+      <a href="../../cong-cu/">Kho công cụ</a>
+      <a href="../../mau-bieu/">Mẫu biểu</a>
+      <a href="../../thuat-ngu/">Thuật ngữ</a>
+      <a href="../../hoi-dap/">Hỏi đáp</a>
+      <a href="../../ban-tin/">Bản tin</a>
+      <a href="../../feed.xml">RSS</a>
+      <a href="../../nhom/">Nhóm nghiên cứu</a>
+      <a href="https://github.com/phuongduycs/phong-nghien-cuu-mo/issues" rel="noopener">Góp ý, báo lỗi</a>
+    </nav>
+    <p class="chan-ban-quyen">© 2026 Nguyễn Bình Phương Duy. Nội dung dùng lại theo giấy phép <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.vi" rel="noopener license">CC BY-NC 4.0</a>. Cập nhật 25/12/2026.</p>
+  </div>
+</footer>
+<dialog id="hop-tim" class="hop-tim" aria-label="Tìm trong toàn site">
+  <form method="dialog" class="hop-tim-dau">
+    <label for="o-tim-chung" class="an">Tìm trong toàn site</label>
+    <input id="o-tim-chung" type="search" placeholder="Tìm công cụ, bước, bài viết…" autocomplete="off">
+    <button type="submit" class="nut-phu">Đóng</button>
+  </form>
+  <ul id="ket-qua-tim" class="ket-qua-tim"></ul>
+  <p id="tim-rong" class="tim-rong" hidden>Không thấy kết quả. Thử từ khoá ngắn hơn, ví dụ “thang đo” hoặc “Scopus”.</p>
+</dialog>
+<script src="../../tai-nguyen/chi-muc.js?v=202612251941"></script>
+<script src="../../tai-nguyen/app.js?v=202612251941"></script>
+</body>
+</html>
