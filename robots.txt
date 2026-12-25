@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://phuongduycs.github.io/phong-nghien-cuu-mo/sitemap.xml
