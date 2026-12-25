@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="vi" data-goc="../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sai lệch phương pháp chung: phòng ngừa trước, kiểm định sau · Phòng Nghiên Cứu Mở</title>
+<meta name="description" content="Khi mọi biến được đo từ cùng một người, cùng một bảng hỏi, cùng một thời điểm, tương quan giữa các biến có thể bị thổi phồng. Các biện pháp thiết kế và các kiểm định thống kê thường dùng.">
+<link rel="canonical" href="https://phuongduycs.github.io/phong-nghien-cuu-mo/ban-tin/sai-lech-phuong-phap-chung/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Phòng Nghiên Cứu Mở">
+<meta property="og:title" content="Sai lệch phương pháp chung: phòng ngừa trước, kiểm định sau">
+<meta property="og:description" content="Khi mọi biến được đo từ cùng một người, cùng một bảng hỏi, cùng một thời điểm, tương quan giữa các biến có thể bị thổi phồng. Các biện pháp thiết kế và các kiểm định thống kê thường dùng.">
+<meta property="og:url" content="https://phuongduycs.github.io/phong-nghien-cuu-mo/ban-tin/sai-lech-phuong-phap-chung/">
+<meta property="og:locale" content="vi_VN">
+<link rel="alternate" type="application/rss+xml" title="Bản tin Phòng Nghiên Cứu Mở" href="../../feed.xml">
+<link rel="icon" href="../../tai-nguyen/bieu-tuong.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=Bricolage+Grotesque:opsz,wght@12..96,500..800&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="../../tai-nguyen/style.css?v=202612251941">
+</head>
+<body class="">
+<a class="bo-qua" href="#noi-dung">Tới nội dung chính</a>
+<header class="dau">
+  <div class="khung dau-trong">
+    <a class="ten-site" href="../../" aria-label="Phòng Nghiên Cứu Mở, về trang chủ">
+      <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path d="M21 4H7a3 3 0 0 0-3 3v18a3 3 0 0 0 3 3h14" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/><rect x="20" y="12" width="8" height="8" rx="1.5" class="dau-cham"/></svg>
+      <span>Phòng Nghiên Cứu Mở</span>
+    </a>
+    <nav class="dieu-huong" aria-label="Điều hướng chính">
+      <a href="../../lo-trinh/">Lộ trình</a>
+      <a href="../../cong-cu/">Công cụ</a>
+      <a href="../../mau-bieu/">Mẫu biểu</a>
+      <a href="../../thuat-ngu/">Thuật ngữ</a>
+      <a href="../../hoi-dap/">Hỏi đáp</a>
+      <a href="../../ban-tin/" aria-current="page">Bản tin</a>
+      <a href="../../nhom/">Nhóm nghiên cứu</a>
+    </nav>
+    <button class="nut-tim" type="button" id="mo-tim" aria-haspopup="dialog">
+      <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="m13 13 4.5 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <span>Tìm</span><kbd>/</kbd>
+    </button>
+  </div>
+</header>
+<main id="noi-dung">
+
+<div class="dau-trang"><div class="khung">
+  <p class="duong-dan"><a href="../../">Trang chủ</a> / <a href="../../ban-tin/">Bản tin</a></p>
+  <h1>Sai lệch phương pháp chung: phòng ngừa trước, kiểm định sau</h1>
+  <p class="dan">Khi mọi biến được đo từ cùng một người, cùng một bảng hỏi, cùng một thời điểm, tương quan giữa các biến có thể bị thổi phồng. Các biện pháp thiết kế và các kiểm định thống kê thường dùng.</p>
+  <p class="meta-bai"><time datetime="2026-12-25">25/12/2026</time><span>Phòng Nghiên Cứu Mở</span><span class="the">Phương pháp</span><span class="the">Khảo sát</span></p>
+</div></div>
+<div class="khung mot-cot"><article class="bai"><p>Phần lớn nghiên cứu khảo sát trong kinh doanh đo biến độc lập và biến phụ thuộc từ cùng một người trả lời, trong cùng một bảng hỏi, tại cùng một thời điểm. Trong điều kiện đó, một phần tương quan quan sát được giữa các biến có thể xuất phát từ cách đo chứ không phải từ quan hệ thực giữa các khái niệm. Hiện tượng này được gọi là sai lệch phương pháp chung (common method bias), và là một trong những nội dung người phản biện thường yêu cầu làm rõ.</p>
+<h2 id="nguon-goc-cua-sai-lech">Nguồn gốc của sai lệch</h2>
+<p>Podsakoff và cộng sự (2003) phân các nguồn sai lệch thành bốn nhóm.</p>
+<div class="cuon"><table><thead><tr><th scope="col">Nhóm</th><th scope="col">Ví dụ</th></tr></thead><tbody><tr><td>Người trả lời</td><td>Xu hướng trả lời theo mong đợi xã hội, xu hướng đồng ý, mong muốn trả lời nhất quán</td></tr><tr><td>Đặc điểm của câu hỏi</td><td>Câu hỏi mơ hồ, câu hỏi gợi ý đáp án, cùng một kiểu thang và cùng nhãn cho mọi câu</td></tr><tr><td>Bối cảnh của câu hỏi</td><td>Thứ tự câu hỏi, câu trước tạo định hướng cho câu sau, bảng hỏi quá dài</td></tr><tr><td>Bối cảnh đo lường</td><td>Biến độc lập và biến phụ thuộc đo cùng thời điểm, cùng địa điểm, cùng phương tiện</td></tr></tbody></table></div>
+<h2 id="phong-ngua-tu-khau-thiet-ke">Phòng ngừa từ khâu thiết kế</h2>
+<p>Biện pháp thiết kế có hiệu lực hơn kiểm định thống kê, vì kiểm định chỉ phát hiện sai lệch sau khi dữ liệu đã thu xong. Các biện pháp thường dùng gồm:</p>
+<ol><li>Tách nguồn dữ liệu: biến phụ thuộc được lấy từ nguồn khác với biến độc lập, chẳng hạn từ người quản lý hoặc từ dữ liệu ghi nhận của doanh nghiệp.</li><li>Tách thời điểm đo: biến độc lập và biến phụ thuộc được đo ở hai đợt cách nhau một khoảng thời gian.</li><li>Tách về hình thức: thay đổi kiểu thang đo hoặc nhãn đáp án giữa các phần, đặt phần trung gian giữa nhóm biến độc lập và nhóm biến phụ thuộc.</li><li>Bảo đảm ẩn danh và nêu rõ không có đáp án đúng hay sai, nhằm giảm xu hướng trả lời theo mong đợi.</li><li>Rà soát câu hỏi: loại câu mơ hồ, câu hỏi kép và câu chứa từ ngữ gợi ý.</li><li>Đưa vào bảng hỏi một biến đánh dấu, tức một khái niệm không có quan hệ lý thuyết với các biến trong mô hình, để sử dụng trong kiểm định về sau.</li></ol>
+<p>Các biện pháp đã áp dụng cần được mô tả trong phần phương pháp, kể cả khi kết quả kiểm định cho thấy sai lệch không đáng kể.</p>
+<h2 id="kiem-dinh-sau-khi-thu-thap">Kiểm định sau khi thu thập</h2>
+<div class="cuon"><table><thead><tr><th scope="col">Kiểm định</th><th scope="col">Cách thực hiện</th><th scope="col">Lưu ý</th></tr></thead><tbody><tr><td>Một nhân tố của Harman</td><td>Phân tích nhân tố khám phá không xoay với toàn bộ biến quan sát; xem nhân tố thứ nhất giải thích bao nhiêu phương sai</td><td>Độ nhạy thấp; không nên là bằng chứng duy nhất</td></tr><tr><td>VIF toàn phần</td><td>Lần lượt lấy từng khái niệm làm biến phụ thuộc của tất cả khái niệm còn lại và xem VIF (Kock, 2015)</td><td>Dùng trong PLS-SEM; ngưỡng tham khảo tại bảng ngưỡng chỉ số</td></tr><tr><td>Biến đánh dấu</td><td>Dùng tương quan giữa biến đánh dấu và các biến trong mô hình để hiệu chỉnh các tương quan còn lại (Lindell &amp; Whitney, 2001)</td><td>Biến đánh dấu phải được chọn và đưa vào bảng hỏi từ trước</td></tr><tr><td>Nhân tố phương pháp chung</td><td>Thêm một nhân tố tiềm ẩn tải lên mọi biến quan sát và so sánh với mô hình gốc</td><td>Dùng trong CB-SEM; mô hình có thể khó hội tụ</td></tr></tbody></table></div>
+<p>Kiểm định Harman được sử dụng rộng rãi vì dễ thực hiện, nhưng Podsakoff và cộng sự (2003) đã chỉ ra rằng kiểm định này hiếm khi phát hiện được sai lệch. Việc báo cáo ít nhất hai kiểm định, kèm các biện pháp thiết kế, là cách trình bày thuyết phục hơn.</p>
+<h2 id="cach-trinh-bay-trong-bai">Cách trình bày trong bài</h2>
+<p>Một đoạn trình bày đầy đủ gồm ba nội dung: các biện pháp phòng ngừa đã áp dụng khi thiết kế, các kiểm định đã thực hiện cùng kết quả, và kết luận về mức độ ảnh hưởng. Ví dụ về cấu trúc:</p>
+<blockquote><p>Để hạn chế sai lệch phương pháp chung, nghiên cứu bảo đảm ẩn danh cho người trả lời, tách phần đo biến độc lập và biến phụ thuộc bằng một nhóm câu hỏi nhân khẩu học, và đưa vào bảng hỏi một biến đánh dấu. Sau khi thu thập, sai lệch được đánh giá bằng VIF toàn phần (Kock, 2015) và kỹ thuật biến đánh dấu (Lindell &amp; Whitney, 2001). Kết quả của hai kiểm định được trình bày tại Phụ lục.</p></blockquote>
+<p>Khi kết quả cho thấy sai lệch đáng kể, cần báo cáo trung thực và nêu trong phần hạn chế; việc bỏ kiểm định cho kết quả không thuận lợi làm giảm độ tin cậy của toàn bộ nghiên cứu. Ngưỡng của các kiểm định có tại <a href="../../nguong-chi-so/">bảng ngưỡng chỉ số</a>, phần thiết kế bảng hỏi tại <a href="../../lo-trinh/thiet-ke-thang-do/">Bước 4</a>.</p>
+<h2 id="tai-lieu">Tài liệu</h2>
+<ul><li>Kock, N. (2015). Common method bias in PLS-SEM: A full collinearity assessment approach. <em>International Journal of e-Collaboration, 11</em>(4), 1–10.</li><li>Lindell, M. K., &amp; Whitney, D. J. (2001). Accounting for common method variance in cross-sectional research designs. <em>Journal of Applied Psychology, 86</em>(1), 114–121.</li><li>Podsakoff, P. M., MacKenzie, S. B., Lee, J.-Y., &amp; Podsakoff, N. P. (2003). Common method biases in behavioral research: A critical review of the literature and recommended remedies. <em>Journal of Applied Psychology, 88</em>(5), 879–903.</li><li>Podsakoff, P. M., MacKenzie, S. B., &amp; Podsakoff, N. P. (2012). Sources of method bias in social science research and recommendations on how to control it. <em>Annual Review of Psychology, 63</em>, 539–569.</li></ul></article><nav class="truoc-sau" aria-label="Bài khác"><a href="../../ban-tin/phong-nghien-cuu-mo-bat-dau/"><small>← Bài trước</small><strong>Phòng Nghiên Cứu Mở bắt đầu hoạt động</strong></a><a class="sau" href="../../ban-tin/tra-loi-phan-bien/"><small>Bài sau →</small><strong>Trả lời phản biện: quy trình sáu bước cho một vòng sửa bài</strong></a></nav></div>
+
+</main>
+<footer class="chan">
+  <div class="khung chan-trong">
+    <div>
+      <p class="chan-ten">Phòng Nghiên Cứu Mở</p>
+      <p>Công cụ, lộ trình và bản tin cho người làm nghiên cứu kinh tế, kinh doanh.</p>
+    </div>
+    <nav aria-label="Liên kết cuối trang">
+      <a href="../../lo-trinh/">Lộ trình tám bước</a>
+      <a href="../../cong-cu/">Kho công cụ</a>
+      <a href="../../mau-bieu/">Mẫu biểu</a>
+      <a href="../../thuat-ngu/">Thuật ngữ</a>
+      <a href="../../hoi-dap/">Hỏi đáp</a>
+      <a href="../../ban-tin/">Bản tin</a>
+      <a href="../../feed.xml">RSS</a>
+      <a href="../../nhom/">Nhóm nghiên cứu</a>
+      <a href="https://github.com/phuongduycs/phong-nghien-cuu-mo/issues" rel="noopener">Góp ý, báo lỗi</a>
+    </nav>
+    <p class="chan-ban-quyen">© 2026 Nguyễn Bình Phương Duy. Nội dung dùng lại theo giấy phép <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.vi" rel="noopener license">CC BY-NC 4.0</a>. Cập nhật 25/12/2026.</p>
+  </div>
+</footer>
+<dialog id="hop-tim" class="hop-tim" aria-label="Tìm trong toàn site">
+  <form method="dialog" class="hop-tim-dau">
+    <label for="o-tim-chung" class="an">Tìm trong toàn site</label>
+    <input id="o-tim-chung" type="search" placeholder="Tìm công cụ, bước, bài viết…" autocomplete="off">
+    <button type="submit" class="nut-phu">Đóng</button>
+  </form>
+  <ul id="ket-qua-tim" class="ket-qua-tim"></ul>
+  <p id="tim-rong" class="tim-rong" hidden>Không thấy kết quả. Thử từ khoá ngắn hơn, ví dụ “thang đo” hoặc “Scopus”.</p>
+</dialog>
+<script src="../../tai-nguyen/chi-muc.js?v=202612251941"></script>
+<script src="../../tai-nguyen/app.js?v=202612251941"></script>
+</body>
+</html>
